@@ -4,6 +4,7 @@
 
 ---
 
+
 ## ✨ What Is Inside This Folder?
 
 This folder has **Bug Bounty platforms from all over the world**, from **different places and different fields**, ordered by the **most famous first**.
