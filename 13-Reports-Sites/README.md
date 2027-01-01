@@ -1,80 +1,113 @@
-<div align="center">
+# 📚 Reference Sites | Learn After The Basics
 
-# 🔍 Reports Sites 📚
-
-### 🎯 Search Any Report You Need, In Security And Beyond
-
-![Reports](https://img.shields.io/badge/Type-Reports%20Sites-2196F3?style=for-the-badge&logo=bookstack&logoColor=white)
-![Real](https://img.shields.io/badge/Reports-Real%20%26%20Open-4CAF50?style=for-the-badge)
-![Bug Bounty](https://img.shields.io/badge/Bug-Bounty-E53935?style=for-the-badge&logo=hackerone&logoColor=white)
-![Topics](https://img.shields.io/badge/Topics-Any%20Field-FF9800?style=for-the-badge)
-
-</div>
-
+> 🎯 **These are not for beginners. These are for after you learn the basics, to get much more experience, and to level up yourself.**
 
 ---
 
-## 🧭 What Is This Folder?
+## 🧠 What Are Reference Sites?
 
-📌 These are the **sites where you can search for reports** on almost any topic you need.
+After you learn what XSS, SQLi, SSRF are, you need **real experience**.
+You need to read how **real hackers** found **real bugs** in **real companies**.
 
-🎯 Whether you are looking for reports in:
-
-- 🌐 **Web & API Security**
-- 🐞 **Bug Bounty**
-- 💻 **Programming**
-- 🛡️ **Any field that needs security**
-
-👉 You will find a report about it.
+These sites are where hackers write their stories, their reports, and their research.
+If you read here every day, you will become stronger, faster.
 
 ---
 
-## 💎 Why Reports?
+## ✍️ 1. Articles & Blogs - Read Every Day
 
-- 🔥 **Direct:** straight to the point
-- 💪 **Strong:** written by experienced people
-- 🔓 **Open:** free to read for everyone
-- ✅ **Real:** real cases, from real people
+### 📝 【entity-Medium¦canonical_name=Medium】
+- [【entity-Medium¦canonical_name=Medium】](https://medium.com)
+- The biggest place where hackers write articles.
+- Search for `Bug Bounty`, `XSS`, `SQL Injection`, you will find 1000s of real stories.
+- Read 1 article every day, and you will learn new tricks every day.
 
-> 🧠 Sometimes you will also find reports **outside programming**, but most of them are about security and how it was broken.
+### 🛡️ InfoSec Writeups
+- [InfoSec Writeups](https://infosecwriteups.com)
+- A 【entity-Medium¦canonical_name=Medium】 publication, only for hacking and security.
+- All articles here are from real bug bounty hunters.
+- Best place to read how people found bugs and got paid.
 
----
+### 📬 Substack
+- [Substack](https://substack.com)
+- A place where experts write newsletters.
+- Many hackers have their own newsletter here, they send you a new trick every week.
+- Follow 2-3 hackers you like, and read their emails.
 
-## 📂 What's Inside?
+### 💻 DEV.to
+- [DEV.to](https://dev.to)
+- A community for developers and hackers.
+- Articles here are simple, easy, and for beginners.
+- Good place to learn how websites work, and how they break.
 
-| 📄 File | 🎯 Content |
-|---------|-----------|
-| 🔍 **[01-Find-Any-Report.md](./01-Find-Any-Report.md)** | The best sites to search for any report |
+### 👽 HackerNoon
+- [HackerNoon](https://hackernoon.com)
+- A big tech blog, with many hacking and security articles.
+- Articles here are longer and deeper.
+- Read it when you want to understand a topic in detail.
 
-🌍 **Sites in the file:**
-
-- 🟢 **HackerOne Hacktivity:** real disclosed reports from real hunters
-- ✍️ **InfoSec Writeups:** technical writeups and deep explanations
-- 📖 **Medium:** stories, ideas, and bypasses from hunters
-
----
-
-## 🚀 How To Use
-
-1. 📂 Open **[01-Find-Any-Report.md](./01-Find-Any-Report.md)**
-2. 🌐 Pick the site that fits what you need
-3. 🔎 Search for your topic or vulnerability
-4. 📖 Read the report carefully
-5. 🧪 Apply what you learned in your own hunting
-
----
-
-## 💡 Tip
-
-> 🎯 **Don't just read, understand.**
-> Ask yourself: *What was the mistake? How was it found? Where else can I find the same bug?*
+### ✍️ Hashnode
+- [Hashnode](https://hashnode.com)
+- Like DEV.to, but for developers and security people.
+- Many beginners write here, so the language is easy.
+- Good place to start writing your own articles too, when you learn something.
 
 ---
 
-<div align="center">
+## 🏆 2. Real Bug Bounty Reports - Learn From Real Bugs
 
-### 🏹 Search Smart, Hunt Smarter 🏆
+### 🔥 Hacktivity - HackerOne
+- [Hacktivity](https://hackerone.com/hacktivity)
+- The official page where HackerOne shows **real disclosed reports**.
+- You see: What was the bug? How did the hacker find it? How much did he get paid?
+- This is the best school in the world. Read 1 report every day.
 
-⭐ **Star the repo if it helped you!** ⭐
+### 🐛 Bugcrowd Disclosures
+- [Bugcrowd Disclosures](https://bugcrowd.com/disclosures)
+- Same idea, but from **Bugcrowd** platform.
+- Real reports, real bugs, real money.
+- Compare HackerOne and Bugcrowd, you will see different styles of hunting.
 
-</div>
+### 🌍 Pentester Land
+- [Pentester Land](https://pentester.land)
+- A collection of the **best writeups** from everywhere.
+- It collects the best reports from HackerOne, Bugcrowd, 【entity-Medium¦canonical_name=Medium】, and more, in one place.
+- If you don't have time, just open this site, and read the top writeups.
+
+---
+
+## 🔬 3. Research - For Advanced Level
+
+### 🎯 PortSwigger Research
+- [PortSwigger Research](https://portswigger.net/research)
+- Research from the company that made **Burp Suite**.
+- They discover **new vulnerabilities** that no one knew before.
+- Hard to read at first, but if you understand it, you will be in the top 1%.
+
+### 📊 Assetnote Research
+- [Assetnote Research](https://www.assetnote.io/resources/research)
+- Research from a company that hunts bugs in big companies.
+- They write about new techniques, new tools, and new bypasses.
+- Read it when you want to learn advanced tricks.
+
+### 🕵️ Google Project Zero
+- [Google Project Zero](https://googleprojectzero.blogspot.com)
+- The most famous research team in the world, from **Google**.
+- They find bugs in Google, Apple, Microsoft, and all big companies.
+- Their articles are very deep, very technical, and very valuable.
+- This is the highest level. Don't start here, come here after 6 months of learning.
+
+---
+
+## 🚀 How To Use These Sites After Basics?
+
+```text
+Week 1-4:  Learn Basics (OWASP + PortSwigger Academy)
+   ↓
+Week 5:    Start reading 【entity-Medium¦canonical_name=Medium】 + InfoSec Writeups (1 article / day)
+   ↓
+Week 6:    Start reading Hacktivity + Bugcrowd Disclosures (1 report / day)
+   ↓
+Week 8:    Start reading Pentester Land + PortSwigger Research
+   ↓
+Month 6+:  Start reading Google Project Zero + Assetnote
