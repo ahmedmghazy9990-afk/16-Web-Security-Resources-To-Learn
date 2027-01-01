@@ -2,6 +2,7 @@
 
 > 🎯 **All Bug Bounty platforms from all over the world, ordered from the most famous to the less famous. Start from the top.**
 
+
 ---
 
 ## 🏆 1. The Most Famous In The World - Start Here
