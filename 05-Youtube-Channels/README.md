@@ -1,7 +1,7 @@
 
 # 🎥 The Bug Bounty & Cybersecurity Video Learning Hub
 ### 🧠 A Curated Collection of Knowledge, Techniques & Practical Security Research
-
+ 
 Welcome to a dedicated collection of YouTube channels and video resources focused on **Bug Bounty Hunting, Web Application Security, API Penetration Testing, Ethical Hacking, and Cybersecurity Research.**
 
 This collection brings together content from security researchers, bug bounty hunters, cybersecurity educators, and technical creators who share their knowledge through practical demonstrations, vulnerability explanations, technical walkthroughs, and real-world security discussions.
