@@ -4,7 +4,6 @@
 
 ---
 
-
 ## 🧠 What Are Reference Sites?
 
 After you learn what XSS, SQLi, SSRF are, you need **real experience**.
@@ -17,17 +16,28 @@ If you read here every day, you will become stronger, faster.
 
 ## ✍️ 1. Articles & Blogs - Read Every Day
 
-### 📝 【entity-Medium¦canonical_name=Medium】
-- [【entity-Medium¦canonical_name=Medium】](https://medium.com)
+### 📝 Medium
+- [Medium](https://medium.com)
 - The biggest place where hackers write articles.
 - Search for `Bug Bounty`, `XSS`, `SQL Injection`, you will find 1000s of real stories.
 - Read 1 article every day, and you will learn new tricks every day.
 
 ### 🛡️ InfoSec Writeups
 - [InfoSec Writeups](https://infosecwriteups.com)
-- A 【entity-Medium¦canonical_name=Medium】 publication, only for hacking and security.
-- All articles here are from real bug bounty hunters.
-- Best place to read how people found bugs and got paid.
+- A Medium publication, only for hacking and security.
+- Articles from bug bounty hunters and security learners.
+- A great place to read how people found bugs and got paid.
+
+### 🔐 Cybersec Writeups
+- [Cybersec Writeups](https://cybersecwriteups.com/)
+- Another place to read security writeups.
+- Use it to see how different people think and test.
+
+### 📰 Intigriti Blog
+- [Intigriti Blog](https://www.intigriti.com/blog/news)
+- The official blog of the **Intigriti** bug bounty platform.
+- News, hunting tips, and technical articles.
+- Follow it to stay updated with new techniques.
 
 ### 📬 Substack
 - [Substack](https://substack.com)
@@ -58,22 +68,47 @@ If you read here every day, you will become stronger, faster.
 ## 🏆 2. Real Bug Bounty Reports - Learn From Real Bugs
 
 ### 🔥 Hacktivity - HackerOne
-- [Hacktivity](https://hackerone.com/hacktivity)
+- [Hacktivity (Disclosed Reports)](https://hackerone.com/hacktivity/overview?queryString=disclosed%3Atrue&sortField=latest_disclosable_activity_at&sortDirection=DESC&pageIndex=0)
 - The official page where HackerOne shows **real disclosed reports**.
 - You see: What was the bug? How did the hacker find it? How much did he get paid?
-- This is the best school in the world. Read 1 report every day.
+- This is one of the best schools in the world. Read 1 report every day.
+
+### 📂 HackerOne Reports on GitHub
+- [hackerone-reports](https://github.com/reddelexc/hackerone-reports)
+- Top disclosed HackerOne reports, organized by **bug type** and **program**.
+- Perfect when you study one vulnerability and want many examples.
+
+### 🔎 Instrecon
+- [Instrecon](https://instrecon.site/)
+- Search disclosed HackerOne reports **by meaning**, not only by keywords.
+- Describe the bug in your own words, and find similar reports.
 
 ### 🐛 Bugcrowd Disclosures
 - [Bugcrowd Disclosures](https://bugcrowd.com/disclosures)
-- Same idea, but from **Bugcrowd** platform.
+- Same idea as Hacktivity, but from the **Bugcrowd** platform.
 - Real reports, real bugs, real money.
 - Compare HackerOne and Bugcrowd, you will see different styles of hunting.
 
 ### 🌍 Pentester Land
-- [Pentester Land](https://pentester.land)
+- [Pentester Land Writeups](https://pentester.land/writeups/)
 - A collection of the **best writeups** from everywhere.
-- It collects the best reports from HackerOne, Bugcrowd, 【entity-Medium¦canonical_name=Medium】, and more, in one place.
+- It collects reports from HackerOne, Bugcrowd, Medium, and more, in one place.
 - If you don't have time, just open this site, and read the top writeups.
+
+### 🗂️ Bugpedia
+- [Bugpedia](https://termireum.github.io/bugpedia/)
+- A library built on **Pentester Land** data, with thousands of writeups.
+- Sort by newest, oldest, or highest bounty.
+
+### 📖 BugBounty.wiki
+- [BugBounty.wiki](https://bugbounty.wiki/)
+- Disclosed reports and writeups from many sources, filed by **bug class** and **technology**.
+- Each report is explained in simple English, with a link to the original.
+
+### 🏛️ Bug Bounty Library
+- [Bug Bounty Library](https://bugbountylibrary.com/)
+- Paid reports, audit findings, real-world hacks, and research.
+- Filter by area: Web & APIs, Cloud, Mobile, AI, Web3, and more.
 
 ---
 
@@ -82,8 +117,8 @@ If you read here every day, you will become stronger, faster.
 ### 🎯 PortSwigger Research
 - [PortSwigger Research](https://portswigger.net/research)
 - Research from the company that made **Burp Suite**.
-- They discover **new vulnerabilities** that no one knew before.
-- Hard to read at first, but if you understand it, you will be in the top 1%.
+- They discover **new vulnerabilities** and techniques.
+- Hard to read at first, but if you understand it, you will be far ahead.
 
 ### 📊 Assetnote Research
 - [Assetnote Research](https://www.assetnote.io/resources/research)
@@ -94,7 +129,7 @@ If you read here every day, you will become stronger, faster.
 ### 🕵️ Google Project Zero
 - [Google Project Zero](https://googleprojectzero.blogspot.com)
 - The most famous research team in the world, from **Google**.
-- They find bugs in Google, Apple, Microsoft, and all big companies.
+- They find bugs in Google, Apple, Microsoft, and other big companies.
 - Their articles are very deep, very technical, and very valuable.
 - This is the highest level. Don't start here, come here after 6 months of learning.
 
@@ -105,10 +140,13 @@ If you read here every day, you will become stronger, faster.
 ```text
 Week 1-4:  Learn Basics (OWASP + PortSwigger Academy)
    ↓
-Week 5:    Start reading 【entity-Medium¦canonical_name=Medium】 + InfoSec Writeups (1 article / day)
+Week 5:    Start reading Medium + InfoSec Writeups + Cybersec Writeups (1 article / day)
    ↓
 Week 6:    Start reading Hacktivity + Bugcrowd Disclosures (1 report / day)
    ↓
-Week 8:    Start reading Pentester Land + PortSwigger Research
+Week 7:    Search by bug type: HackerOne Reports + Instrecon + BugBounty.wiki
+   ↓
+Week 8:    Start reading Pentester Land + Bugpedia + Bug Bounty Library + PortSwigger Research
    ↓
 Month 6+:  Start reading Google Project Zero + Assetnote
+```
