@@ -1,82 +1,71 @@
-# 📚 Learn Web Security | Where To Learn From
+# 🌐 Learn Web Security | The Security Knowledge Vault
 
-> 🎯 **These are the places where you can learn Web Security from zero to pro. No more searching, everything is here.**
-
----
-
-
-## 🧭 How To Use This File?
-
-| 🔢 Step | 🎯 What To Do? |
-| :--- | :--- |
-| **1** | Start with **OWASP** and **PortSwigger** - They teach you the theory |
-| **2** | Then go to **PayloadsAllTheThings** and **SecLists** - They give you the tools to practice |
-| **3** | Then open **My Repos** - They organize everything for you |
+> 🎯 **Free resources to learn Web Security, API Security, Penetration Testing, and Bug Bounty from zero to pro, all in one place.**
 
 ---
 
-## 🌍 1. The Official Learning Places
+## 🌍 1. Start Here: Official Learning
 
-### 🛡️ OWASP - Open Web Application Security Project
-- [OWASP](https://owasp.org)
-- The biggest official project for Web Security in the world.
-- It has the famous **OWASP Top 10**, the list of the 10 most dangerous vulnerabilities.
-- If you want to understand what a vulnerability is, why it happens, and how to fix it, start here.
-- This is the place every company trusts.
+| # | 🌐 Resource | 🎯 Main Focus | 🔗 Visit |
+|:-:|---|---|:-:|
+| 01 | 🛡️ **OWASP** | The main open-source application security project, home of the OWASP Top 10 | [Explore](https://owasp.org/) |
+| 02 | 🎯 **PortSwigger Web Security Academy** | Free lessons and hands-on labs from the makers of Burp Suite | [Explore](https://portswigger.net/web-security) |
+| 03 | 📚 **OWASP Top 10 Training** | The most critical web application security risks | [Explore](https://devguide.owasp.org/en/07-training-education/05-top-ten/) |
+| 04 | 🔌 **OWASP API Security Project** | API risks, vulnerabilities, and best practices | [Explore](https://owasp.org/projects/api-security-project) |
+| 05 | 🎓 **Google Bug Hunters Learn** | Bug bounty learning material and research guidance | [Explore](https://bughunters.google.com/learn) |
 
-### 🎯 PortSwigger - Web Security Academy
-- [PortSwigger](https://portswigger.net)
-- The company that made **Burp Suite**, the tool every hacker uses.
-- It has **Web Security Academy**, free labs for every vulnerability.
-- You read a small lesson, then you solve a real lab, step by step.
-- Best place to learn by doing, not just reading.
+## 📖 2. Guides & Methodology
 
----
+| # | 🌐 Resource | 🎯 Main Focus | 🔗 Visit |
+|:-:|---|---|:-:|
+| 06 | 🧪 **OWASP WSTG** | Structured web security testing methodology | [Explore](https://wstg.owasp.org/latest/) |
+| 07 | 🧾 **OWASP Cheat Sheet Series** | Security best practices and defensive techniques | [Explore](https://cheatsheetseries.owasp.org/) |
+| 08 | 🧠 **HackTricks** | Practical techniques and methodologies | [Explore](https://hacktricks.wiki/en/index.html) |
 
-## 🧰 2. The Tools & Payloads - For Practice
+## 🧰 3. Payloads & Wordlists
 
-### 💣 PayloadsAllTheThings
-- [PayloadsAllTheThings](https://github.com/swisskyrepo/payloadsallthethings)
-- The biggest collection of payloads in the world.
-- Payload = the code you send to test if a vulnerability exists.
-- It has payloads for **XSS, SQLi, SSRF, SSTI, File Upload**, and everything.
-- When you learn a vulnerability, come here to find payloads to try.
+| # | 🌐 Resource | 🎯 Main Focus | 🔗 Visit |
+|:-:|---|---|:-:|
+| 09 | 💣 **PayloadsAllTheThings** | Payloads for XSS, SQLi, SSRF, SSTI, file upload, and more | [Explore](https://github.com/swisskyrepo/PayloadsAllTheThings) |
+| 10 | 📂 **SecLists** | Wordlists for fuzzing, directories, subdomains, and passwords | [Explore](https://github.com/danielmiessler/SecLists) |
 
-### 📂 SecLists
-- [SecLists](https://github.com/danielmiessler/seclists)
-- The biggest collection of **wordlists** for hackers.
-- Wordlist = a list of words the tool tries, to find hidden files, passwords, or parameters.
-- It has lists for **usernames, passwords, directories, subdomains, fuzzing**, and more.
-- Every tool like **FFUF, Gobuster, Burp Intruder** uses SecLists.
+## 🔬 4. Research, Talks & Community
 
----
+| # | 🌐 Resource | 🎯 Main Focus | 🔗 Visit |
+|:-:|---|---|:-:|
+| 11 | 🔬 **PortSwigger Research** | Advanced web security research and discoveries | [Explore](https://portswigger.net/research) |
+| 12 | ⚡ **0day.kr** | Security research and vulnerability resources | [Explore](https://0day.krsecurity.net/) |
+| 13 | 🎤 **Jason Haddix (InfoCon DB)** | Bug bounty talks and presentations | [Explore](https://infocondb.org/presenter/jason-haddix) |
+| 14 | 🏴 **Bug Bounty DEF CON** | Bug bounty community content and discussions | [Explore](https://www.bugbountydefcon.com/) |
+| 15 | 🎙️ **Critical Thinking Podcast** | A podcast about bug bounty hunting and techniques | [Explore](https://www.criticalthinkingpodcast.io/) |
 
-## 🗂️ 3. My Repos - My Own Organized Library
+## 🗂️ 5. My Repos
 
-### 📚 06-Web-Security-Resources-To-Learn
-- [06-Web-Security-Resources-To-Learn](https://github.com/ahmedmghazy9990-afk/06-Web-Security-Resources-To-Learn)
-- My personal collection of **all the resources to learn from**.
-- Courses, websites, YouTube channels, books, and roadmaps.
-- I collected them so you don't waste time searching.
-- Start here if you don't know where to start.
-
-### 🐛 02-Web-Security-Vulnerabilities
-- [02-Web-Security-Vulnerabilities](https://github.com/ahmedmghazy9990-afk/02-Web-Security-Vulnerabilities)
-- My personal collection of **all vulnerabilities, explained one by one**.
-- Each vulnerability has: What is it? How does it work? How to find it? How to exploit it? How to fix it?
-- This is the repo where you learn the real hacking, step by step.
+| # | 🌐 Resource | 🎯 Main Focus | 🔗 Visit |
+|:-:|---|---|:-:|
+| 16 | 📚 **06 - Web Security Resources To Learn** | Courses, websites, YouTube channels, books, and roadmaps | [Explore](https://github.com/ahmedmghazy9990-afk/06-Web-Security-Resources-To-Learn) |
+| 17 | 🐛 **02 - Web Security Vulnerabilities** | Each vulnerability: how it works, how to find it, and how to fix it | [Explore](https://github.com/ahmedmghazy9990-afk/02-Web-Security-Vulnerabilities) |
 
 ---
 
-## 🚀 The Perfect Learning Road
+## 🚀 The Learning Road
 
 ```text
-OWASP (Learn What) 
+OWASP (Learn What)
    ↓
 PortSwigger Academy (Learn How + Practice Labs)
    ↓
-PayloadsAllTheThings + SecLists (Get Payloads & Wordlists)
+PayloadsAllTheThings + SecLists (Payloads & Wordlists)
    ↓
-My Repos (Organize Everything + Follow My Road)
+My Repos (Organize Everything)
    ↓
-Bug Bounty Platforms (Start Hunting & Earning)
+Bug Bounty Platforms (Start Hunting)
+```
+
+## ⚠️ Ethical Learning
+
+These resources are for education and authorized security testing only. Follow the law and program rules, and test only systems you have explicit permission to test.
+
+---
+
+### 🔐 Knowledge Is the First Step. Practice Makes the Difference.
