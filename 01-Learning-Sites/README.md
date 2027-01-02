@@ -2,6 +2,7 @@
 
 > 🎯 **Free resources to learn Web Security, API Security, Penetration Testing, and Bug Bounty from zero to pro, all in one place.**
 
+
 ---
 
 ## 🌍 1. Start Here: Official Learning
